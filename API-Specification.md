@@ -10,19 +10,19 @@
 Given `lectureId`, join Socket room `Lecture_${lectureId}`
 
 **Request type**  
-```JS
+```js
 {
-lectureId: number
-textMessage: string
+  lectureId: number
+  textMessage: string
 }
 ```
 
 **Return type**  
 emit 'JoinLecture' - back to sender
-```JS
+```js
 {
-lectureId: number
-status: number
+  lectureId: number
+  status: number
 }
 ```
 
