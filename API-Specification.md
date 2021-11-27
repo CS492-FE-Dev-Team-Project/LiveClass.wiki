@@ -112,6 +112,8 @@ to(room).emit 'InstructorPause' - to every other clients in the same room
 None
 ```
 
+<br>
+
 #### 6. TimeMarkerClicked 
 
 -**Description**  
