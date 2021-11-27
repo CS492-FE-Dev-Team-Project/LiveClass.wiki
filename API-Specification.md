@@ -6,18 +6,17 @@
 ### Event specifications
 #### 1. JoinLecture
 
-**Description**  
+-**Description**  
 Given `lectureId`, join Socket room `Lecture_${lectureId}`
 
-**Request type**  
+-**Request type**  
 ```js
 {
   lectureId: number
-  textMessage: string
 }
 ```
 
-**Return type**  
+-**Return type**  
 emit 'JoinLecture' - back to sender
 ```js
 {
@@ -26,7 +25,118 @@ emit 'JoinLecture' - back to sender
 }
 ```
 
+<br>
 
+#### 2. ChatTextMessage 
+
+-**Description**  
+Send local chat to other clients in the same room
+
+-**Request type**  
+```js
+{
+  lectureId: number
+  textMessage: string
+}
+```
+
+-**Return type**  
+to(room).emit 'ChatTextMessage' - to every other clients in the same room
+```js
+{
+  time: Date
+  textMessage: string
+}
+```
+
+<br>
+
+#### 3. InstructorTimeChange 
+
+-**Description**  
+Send changed time to other clients in the same room
+
+-**Request type**  
+```js
+{
+  lectureId: number
+  newtime: number
+}
+```
+
+-**Return type**  
+to(room).emit 'InstructorTimeChange' - to every other clients in the same room
+```js
+{
+  newtime: number
+}
+```
+
+<br>
+
+#### 4. InstructorPlay 
+
+-**Description**  
+Send play event to other clients in the same room
+
+-**Request type**  
+```js
+{
+  lectureId: number
+}
+```
+
+-**Return type**  
+to(room).emit 'InstructorPlay' - to every other clients in the same room
+```js
+None
+```
+
+<br>
+
+#### 5. InstructorPause 
+
+-**Description**  
+Send pause event to other clients in the same room
+
+-**Request type**  
+```js
+{
+  lectureId: number
+}
+```
+
+-**Return type**  
+to(room).emit 'InstructorPause' - to every other clients in the same room
+```js
+None
+```
+
+#### 6. TimeMarkerClicked 
+
+-**Description**  
+Send 'TimeMarkerClicked' event back to the sender's chat component  
+
+-**Request type**  
+```js
+{
+  lectureId: number
+  markerId: number
+  markerType: MarkerType
+}
+```
+
+-**Return type**  
+emit 'TimeMarkerClicked' - back to sender (chat component is listening)
+```js
+{
+  markerId: number
+  markerType: MarkerType
+}
+```
+
+
+정보 백업용 - 처음에 만들었던 테이블  
 ---
 
 | Event name                    | Request type                 | Return type            | description       |
