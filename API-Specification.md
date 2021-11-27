@@ -6,10 +6,10 @@
 ### Event specifications
 1. JoinLecture
 
-    #### Description       
+    ##### Description       
     Given `lectureId`, join Socket room `Lecture_${lectureId}`
 
-    #### Request type
+    ##### Request type
     ```JS
     {
         lectureId: number
@@ -17,7 +17,7 @@
     }
     ```
 
-    #### Return type  
+    ##### Return type  
     emit 'JoinLecture' - back to sender
     ```JS
     {
