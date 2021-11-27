@@ -4,23 +4,23 @@
 # Websocket
 
 ### Event specifications
-#### 1. JoinLecture
+#### 1. JoinClass
 
 -**Description**  
-Given `lectureId`, join Socket room `Lecture_${lectureId}`
+Given `classUuid`, join Socket room of given class
 
 -**Request type**  
 ```js
 {
-  lectureId: number
+  classUuid: number
 }
 ```
 
 -**Return type**  
-emit 'JoinLecture' - back to sender
+emit 'JoinClass' - back to sender
 ```js
 {
-  lectureId: number
+  classUuid: number
   status: number
 }
 ```
@@ -35,7 +35,7 @@ Send local chat to other clients in the same room
 -**Request type**  
 ```js
 {
-  lectureId: number
+  classUuid: number
   textMessage: string
 }
 ```
@@ -59,7 +59,7 @@ Send changed time to other clients in the same room
 -**Request type**  
 ```js
 {
-  lectureId: number
+  classUuid: number
   newtime: number
 }
 ```
@@ -82,7 +82,7 @@ Send play event to other clients in the same room
 -**Request type**  
 ```js
 {
-  lectureId: number
+  classUuid: number
 }
 ```
 
@@ -102,7 +102,7 @@ Send pause event to other clients in the same room
 -**Request type**  
 ```js
 {
-  lectureId: number
+  classUuid: number
 }
 ```
 
@@ -122,7 +122,7 @@ Send 'TimeMarkerClicked' event back to the sender's chat component
 -**Request type**  
 ```js
 {
-  lectureId: number
+  classUuid: number
   markerId: number
   markerType: MarkerType
 }
