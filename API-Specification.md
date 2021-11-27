@@ -3,28 +3,28 @@
 
 # Websocket
 
-#### Event name   
-JoinLecture
+### Event specifications
+1. JoinLecture
 
-#### Request type
-```JS
-{
-    lectureId: number
-    textMessage: string
-}
-```
+    #### Description       
+    Given `lectureId`, join Socket room `Lecture_${lectureId}`
 
-#### Return type  
-emit 'JoinLecture' - back to sender
-```JS
-{
-    lectureId: number
-    status: number
-}
-```
+    #### Request type
+    ```JS
+    {
+        lectureId: number
+        textMessage: string
+    }
+    ```
 
-#### Description       
-Given `lectureId`, join Socket room `Lecture_${lectureId}`
+    #### Return type  
+    emit 'JoinLecture' - back to sender
+    ```JS
+    {
+        lectureId: number
+        status: number
+    }
+    ```
 
 
 ---
