@@ -16,12 +16,16 @@ There are two ways to start project :
 
 <br>
 
-2. Run two separately, each using different ports (localhost:3000, 5000) - for Development
+2. Run two separately, each using different ports (localhost:3000, 5000) - for Client Development
     
     To run client,  `yarn start` at [client directory](./client/) to build client and start on its own.  
-    To run server, `yarn up` at [server directory](./server/) to build server Docker image and start container.
-
     This is often used to facilitate works on client-side only, as updates to client are reflected directly (by Webpack watch) without having to build it into hosting server. 
+
+    To run server, `yarn up` at [server directory](./server/) to build server Docker image and start container.
+    If you want to rebuild the container, run `docker-compose up --build`.
+    Server will run with `nodemon`, watching modifications in [src](./server/src) directory. The server will be automatically re-run when files in [src](./server/src) are modified.
+
+
 
 
 <br>
