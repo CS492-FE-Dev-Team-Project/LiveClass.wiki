@@ -135,6 +135,8 @@ emit 'TimeMarkerClicked' - back to sender (chat component is listening)
 }
 ```
 
+<br>
+<br>
 
 정보 백업용 - 처음에 만들었던 테이블  
 ---
