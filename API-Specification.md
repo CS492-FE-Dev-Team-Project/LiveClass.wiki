@@ -142,7 +142,7 @@ Classmate과의 채팅 가져오는 API (❓ 1:1 채팅?)
 
 <br>
 
-## In Lecture (
+## In Lecture (Marker, Audio-message, Chatting message 등)
 #### Send Audiomessage
 
 <br>
@@ -175,7 +175,7 @@ Timeline marker의 핵심적인 정보 (추후 변경 가능)
 
 <br>
 
-#### Create Time Marker
+### Create Time Marker ❌
 
 일단 원하는 시간대에 마커 만들고, 마커 클릭하면 slack thread 처럼 작동하도록
 
@@ -199,7 +199,7 @@ DB schema를 보니까, Marker가 ClassMember, Lecture랑 연결되어 있으므
 <br>
 
 
-#### Get TimeMarker Discussion message
+### Get TimeMarker Discussion message ❌
 
 마커 클릭하면, 관련된 메시지(채팅)이 떠야함 - slack thread 처럼 
 
@@ -229,7 +229,7 @@ DB schema를 보니까, Marker가 ClassMember, Lecture랑 연결되어 있으므
 <br>
 
 
-####  Create TimeMarker Discussion message (🔥 아직 message entity 안 만듦)
+###  Create TimeMarker Discussion message (🔥 아직 message entity 안 만듦) ❌
 
 - Request data type
 
