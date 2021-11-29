@@ -45,9 +45,9 @@ Send local chat to other clients in the same room
 to(room).emit 'ChatTextMessage' - to every other clients in the same room
 ```js
 {
-  dateStr: string
-  textMessage: string
-  chatUserName: string
+  dateStr: string,
+  textMessage: string,
+  chatUserName: string,
   isMy: boolean
 }
 ```
@@ -62,7 +62,7 @@ Send changed time to other clients in the same room
 -**Request type**  
 ```js
 {
-  classUuid: number
+  classUuid: number,
   newtime: number
 }
 ```
@@ -125,8 +125,8 @@ Send 'TimeMarkerClicked' event back to the sender's chat component
 -**Request type**  
 ```js
 {
-  classUuid: number
-  markerId: number
+  classUuid: number,
+  markerId: number,
   markerType: MarkerType
 }
 ```
@@ -135,7 +135,7 @@ Send 'TimeMarkerClicked' event back to the sender's chat component
 emit 'TimeMarkerClicked' - back to sender (chat component is listening)
 ```js
 {
-  markerId: number
+  markerId: number,
   markerType: MarkerType
 }
 ```
