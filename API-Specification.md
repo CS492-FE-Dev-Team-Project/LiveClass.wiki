@@ -20,7 +20,7 @@ Given `classUuid`, join Socket room of given class
 emit 'JoinClass' - back to sender
 ```js
 {
-  classUuid: number
+  classUuid: number,
   status: number
 }
 ```
@@ -35,7 +35,8 @@ Send local chat to other clients in the same room
 -**Request type**  
 ```js
 {
-  classUuid: number
+  classUuid: number,
+  currentUserName: string,
   textMessage: string
 }
 ```
@@ -44,8 +45,10 @@ Send local chat to other clients in the same room
 to(room).emit 'ChatTextMessage' - to every other clients in the same room
 ```js
 {
-  time: Date
+  dateStr: string
   textMessage: string
+  chatUserName: string
+  isMy: boolean
 }
 ```
 
