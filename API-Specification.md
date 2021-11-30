@@ -223,7 +223,7 @@ DB schema를 보니까, Marker가 ClassMember, Lecture랑 연결되어 있으므
 | date     | Date    | required | message creation date             |
 | message  | string  | required |                                   |
 
-🔥 isMy를 어떻게 판단할까? `client/src/data/chatMessages.ts`에 있는 더미데이터엔 있길래 일단 가져왔는데..
+❓ isMy를 어떻게 판단할까? `client/src/data/chatMessages.ts`에 있는 더미데이터엔 있길래 일단 가져왔는데..
 ➡️ 각 사용자가 자신의 userID가 뭔지 알고 있게 하고, Message에 작성자 `userID` 정보를 저장해서 비교하는 방법?
 
 <br>
@@ -238,10 +238,10 @@ DB schema를 보니까, Marker가 ClassMember, Lecture랑 연결되어 있으므
 | name     | type    | required | description                                   |
 | -------- | ------- | -------- | --------------------------------------------- |
 | markerID | number  | required | in which marker do you wish to store messages |
-| userName | string  | required |                                               |
-| isMy     | boolean | required | to distinguish if message is mine             |
-| date     | Date    | required | message creation date                         |
-| message  | string  | required |                                               |
+| userID | number | required | user that created message |
+| message  | string  | required |    |                            
+
+❓ createdDate는 `@CreateDateColumn()`에 의해 자동 생성되는거 쓰면 되겠지?
 
 
 - Return data type
