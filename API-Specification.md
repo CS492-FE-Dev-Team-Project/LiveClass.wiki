@@ -13,7 +13,7 @@ Array of Below Data type.
 
 |name | type | description|
 |-- | -- | -- | 
-|classCode | number | Class code|
+|classUuid | String | Class Id |
 |name | string | Name of the Joined Class|
 |subtitle | string | Subtitle of Joined Class|
 |memberType |  "Instructor" or "Student" | Member Type of the Class|
@@ -33,7 +33,7 @@ Array of Below Data type.
 
 |name | type | description|
 |-- | -- | -- | 
-|classCode | number | Class code for Join|
+|classUuid | string| Class Id|
 |title | string | Name of the New Class|
 |subtitle | string | Subtitle of new class|
 
@@ -46,13 +46,13 @@ Array of Below Data type.
 
 |name | type | required | description|
 |-- | -- | -- | --|
-|classCode | number | required | Class code|
+|classUuid | string| required | Class Id|
 
 - Return
 
 |name | type | description|
 |-- | -- | -- | 
-|classCode | number | Class code|
+|classUuid | string| Class Id|
 |name | string | Name of the Joined Class|
 |subtitle | string | Subtitle of Joined Class|
 
@@ -66,7 +66,7 @@ Class에 등록된 lecture 리스트 가져올 때 사용하는 API
 
 |name | type | required | description|
 |-- | -- | -- | --|
-|classCode | number | required | Class code |
+|classUuid | string| required | Class Id |
 
 - Return
 
@@ -86,7 +86,7 @@ Class에 등록된 lecture 리스트 가져올 때 사용하는 API
 
 |name | type | required | description|
 |-- | -- | -- | --|
-|classCode | number| required | Class code |
+|classUuid | string| required | Class Id |
 |lectureDate | string | Date of lecture |
 |lectureName | string | Name of the lecture |
 |playlist| string | Playlist set for the lecture |
@@ -125,7 +125,7 @@ Class leftmenu의 lecture 클릭해서, 해당 Lecture에 들어가기
 
 |name | type | required | description|
 |-- | -- | -- | --|
-|classCode | string | required | Name of the New Class|
+|classUuid | string | required | Class Id |
 
 - Return
 List of students
