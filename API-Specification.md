@@ -265,7 +265,7 @@ Given `classUuid`, join Socket room of given class
 -**Request type**  
 ```js
 {
-  classUuid: number
+  classUuid: string
 }
 ```
 
@@ -273,7 +273,7 @@ Given `classUuid`, join Socket room of given class
 emit 'JoinClass' - back to sender
 ```js
 {
-  classUuid: number,
+  classUuid: string,
   status: number
 }
 ```
@@ -288,7 +288,7 @@ Send local chat to other clients in the same room
 -**Request type**  
 ```js
 {
-  classUuid: number,
+  classUuid: string,
   currentUserName: string,
   textMessage: string
 }
@@ -315,7 +315,7 @@ Send changed time to other clients in the same room
 -**Request type**  
 ```js
 {
-  classUuid: number,
+  classUuid: string,
   newtime: number
 }
 ```
@@ -338,7 +338,7 @@ Send play event to other clients in the same room
 -**Request type**  
 ```js
 {
-  classUuid: number
+  classUuid: string
 }
 ```
 
@@ -358,7 +358,7 @@ Send pause event to other clients in the same room
 -**Request type**  
 ```js
 {
-  classUuid: number
+  classUuid: string
 }
 ```
 
@@ -378,7 +378,7 @@ Send 'TimeMarkerClicked' event back to the sender's chat component
 -**Request type**  
 ```js
 {
-  classUuid: number,
+  classUuid: string,
   markerId: number,
   markerType: MarkerType
 }
