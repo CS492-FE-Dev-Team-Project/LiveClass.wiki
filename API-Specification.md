@@ -66,7 +66,7 @@ Class에 등록된 lecture 리스트 가져올 때 사용하는 API
 
 |name | type | required | description|
 |-- | -- | -- | --|
-|classCode | string | required | Name of the New Class|
+|classCode | number | required | Class code |
 
 - Return
 
@@ -86,7 +86,7 @@ Class에 등록된 lecture 리스트 가져올 때 사용하는 API
 
 |name | type | required | description|
 |-- | -- | -- | --|
-|classCode | string | required | Name of the New Class|
+|classCode | number| required | Class code |
 |lectureDate | string | Date of lecture |
 |lectureName | string | Name of the lecture |
 |playlist| string | Playlist set for the lecture |
