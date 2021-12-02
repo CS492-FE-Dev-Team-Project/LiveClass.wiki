@@ -119,7 +119,7 @@ Class leftmenu의 lecture 클릭해서, 해당 Lecture에 들어가기
 
 <br>
 
-#### Get Student List ❌ 
+#### Get Member List ❌ 
 현재 class에 join한 member list 가져오기
 
 - Request
@@ -129,7 +129,7 @@ Class leftmenu의 lecture 클릭해서, 해당 Lecture에 들어가기
 |classUuid | string | required | Class Id |
 
 - Return
-List of students
+List of members
 
 |name | type | description|
 |-- | -- | -- | 
