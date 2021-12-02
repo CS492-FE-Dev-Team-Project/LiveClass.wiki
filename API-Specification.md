@@ -106,7 +106,8 @@ Class leftmenu의 lecture 클릭해서, 해당 Lecture에 들어가기
 
 |name | type | required | description|
 |-- | -- | -- | --|
-|lectureId| number | Lecture Id for later use |
+|classUuid | String | required | Class where lecture is created |
+|lectureId| number | required | Chosen lecture |
 
 - Return
 
