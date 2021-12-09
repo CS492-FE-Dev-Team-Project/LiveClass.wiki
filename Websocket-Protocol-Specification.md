@@ -43,34 +43,80 @@ classUuid에 해당하는 Class 소켓 룸으로 입장합니다.
 }
 ```
 
-<br/>
-
 ## GetLectures
+
+해당 Class의 Lecture들을 요청한 Client에게 보내줍니다.
 
 ### Client -> Server
 - Data
+```js
+{
+  classUuid: string
+}
+```
 - Server State
+```
+No Change
+```
 
 ### Server -> Client
 - Data
+```js
+{
+  lectures: Lecture[]; // server/src/data/lecture.ts
+  status: number 
+}
+```
+
 
 ## CreateLecture
 
 ### Client -> Server
 - Data
+```js
+{
+  classUuid: string;
+  lectureDate: Date;
+  lectureName: string;
+  playlist: string;
+}
+```
 - Server State
+1. Save lecture in DB with given data type
+2. Broadcast created lecture to class socket room
+3. Send Back created lecture to client
 
 ### Server -> Client
 - Data
+```js
+{
+  lecture: Lecture; // server/src/data/lecture.ts 
+  status: number;
+}
+```
 
 ## GetClassMembers
 
 ### Client -> Server
 - Data
+```js
+{
+  classUuid: string;
+}
+```
 - Server State
+```js
+No Change
+```
 
 ### Server -> Client
 - Data
+```js
+{
+  members: Member[]; // server/src/data/member.ts
+  status: number;
+}
+```
 
 # Lecture Protocols
 
