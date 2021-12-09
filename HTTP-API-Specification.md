@@ -10,11 +10,11 @@ LiveClass에서 사용되는 REST api의 목록입니다.
 
 - **GET** `/me`라고 쓰여 있는 api를 사용하고 싶으시다면 `http://[Base Url]/api/me`로 HTTP GET request를 보내면 됩니다.
 
-## Lobby API 
+# Lobby API 
 
 Lobby Page에서 사용되는 API들입니다.
 
-### **GET** `/lobby/classes`
+## **GET** `/lobby/classes`
 
 Lobby Page에서 보일 유저가 속한 Class 목록 가져오는 api입니다.
 
@@ -41,7 +41,7 @@ Nothing
 
 <br>
 
-### **POST** `/lobby/class`
+## **POST** `/lobby/class`
 
 새 Class를 만들 때 사용하는 api입니다.
 
@@ -71,7 +71,7 @@ Nothing
 
 <br>
 
-### **PATCH** `/lobby/class`
+## **PATCH** `/lobby/class`
 
 기존의 Class에 Join할 때 사용하는 API입니다. 이미 등록된 사용자는 등록되지 않습니다.
 
@@ -100,9 +100,9 @@ Nothing
 
 <br>
 
-## In Class API (Class Page에서 사용될 API)
+# In Class API (Class Page에서 사용될 API)
 
-#### Get Lecture List ❌
+## Get Lecture List ❌
 Class에 등록된 lecture 리스트 가져올 때 사용하는 API
 - Request
 
