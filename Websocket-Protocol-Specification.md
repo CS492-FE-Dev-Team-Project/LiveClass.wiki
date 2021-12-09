@@ -124,10 +124,23 @@ No Change
 
 ### Client -> Server
 - Data
+{
+  classUuid: string;
+  lectureId: number;
+}
+
 - Server State
+1. Check if user is in lecture.
+2-1. If he or she is in the lecture, do nothing.
+2-2. If he is not in the lecture, join user into lecture socket room and broadcast that user joined to lecture room.
+3. Send back user and lecture information to requested user (in both above cases)
+
 
 ### Server -> Client
 - Data
+```js
+
+```
 
 ## ExitLecture
 
