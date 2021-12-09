@@ -27,3 +27,10 @@
 |2021/11/17| [서버 디자인 & 인증 전략 & 컴포넌트 구현](https://github.com/CS492-FE-Dev-Team-Project/FE-Dev-Client/issues/25)|
 |2021/11/24|[HTTP api 구현 & 컴포넌트 구현](https://github.com/CS492-FE-Dev-Team-Project/FE-Dev-Client/issues/25)|
 |2021/12/01|[웹소켓 프로토콜 구현 & 배포 준비](https://github.com/CS492-FE-Dev-Team-Project/FE-Dev-Client/issues/96)|
+
+|Date|Link|
+|---|---|
+|2021/11/04|[2차 멘토링](https://github.com/CS492-FE-Dev-Team-Project/FE-Dev-Client/issues/21)|
+|2021/11/11|[3차 멘토링](https://github.com/CS492-FE-Dev-Team-Project/FE-Dev-Client/issues/29)|
+|2021/11/18|[4차 멘토링](https://github.com/CS492-FE-Dev-Team-Project/FE-Dev-Client/issues/39)|
+|2021/11/25|[5차 멘토링](https://github.com/CS492-FE-Dev-Team-Project/FE-Dev-Client/issues/76)|
