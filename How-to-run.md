@@ -9,7 +9,7 @@ For security reasons, we use `dotenv` file to configure environmental variables.
 
 To host the server in your own local machine or any other environments, you need to set `.env` file for both server/client.
 
-Especially, LiveClass uses naver login api, papago language detection/translation api, google youtube apis at runtime. 
+Especially, LiveClass uses **naver login api**, **papago language detection/translation api**, **google youtube apis** at runtime. 
 
 So to host the service as normal, you should provide the api keys in the `.env` files.
 
