@@ -1,60 +1,104 @@
 # HTTP
 
-## Lobby API (Lobby Page에서 사용될 API들)
-#### Get Class List ✅
-Lobby Page에서 보일 유저가 속한 Class 목록 가져오는 API
+LiveClass에서 사용되는 REST api의 목록입니다.
+
+모든 api는 private api로, LiveClass에 가입한 유저만이 인증 후 사용할 수 있습니다.
+
+네이버 로그인을 통해 서비스에 가입/로그인 후에 session-cookie를 이용해 인증합니다.
+
+인증되지 않은 사용자의 요청의 경우 status code 404 (Unauthorized Request) Response를 보내면서 요청을 거부합니다.
+
+모든 api 요청은 서버의 `http://[Base Url]/api/[api endpoint]`의 형태로 사용하실 수 있습니다.
+
+- **GET** `/me`라고 쓰여 있는 api를 사용하고 싶으시다면 `http://[Base Url]/api/me`로 HTTP GET request를 보내면 됩니다.
+
+## Lobby API 
+
+Lobby Page에서 사용되는 API들입니다.
+
+### **GET** `/lobby/classes`
+
+Lobby Page에서 보일 유저가 속한 Class 목록 가져오는 api입니다.
 
 - Request
 
+```
 Nothing
+```
 
 - Return
-Array of Below Data type.
 
-|name | type | description|
-|-- | -- | -- | 
-|classUuid | String | Class Id |
-|name | string | Name of the Joined Class|
-|subtitle | string | Subtitle of Joined Class|
-|memberType |  "Instructor" or "Student" | Member Type of the Class|
+```js
+{
+  classes:                  // array or classes
+  {                
+    uuid: string;           // class uuid
+    title: string;          // class title
+    subtitle: string;       // class subtitle
+    memberType: MemberType; // student or instructor
+  }[];
+  status: number;
+}
+```
 
 <br>
 
-#### Create Class ✅
-새 Class를 만들 때 사용하는 API
+### **POST** `/lobby/class`
+
+새 Class를 만들 때 사용하는 api입니다.
+
 - Request
 
-|name | type | required | description|
-|-- | -- | -- | --|
-|name | string | required | Name of the New Class|
-|title | string | optional | Subtitle - Optional|
+```js
+{
+  title: string,
+  subtitle: string
+}
+```
 
 - Return
 
-|name | type | description|
-|-- | -- | -- | 
-|classUuid | string| Class Id|
-|title | string | Name of the New Class|
-|subtitle | string | Subtitle of new class|
+```js
+{
+  class:
+  {
+    uuid: string;
+    title: string;
+    subtitle: string;
+    memberType: MemberType.INSTRUCTOR; // instructor
+  };
+  status: number
+}
+```
 
 <br>
 
-#### Join Class ✅
-기존의 Class에 Join할 때 사용하는 API
+### **PATCH** `/lobby/class`
+
+기존의 Class에 Join할 때 사용하는 API입니다. 이미 등록된 사용자는 등록되지 않습니다.
 
 - Request
 
-|name | type | required | description|
-|-- | -- | -- | --|
-|classUuid | string| required | Class Id|
+```js
+{
+  classUuid: string
+}
+```
 
 - Return
 
-|name | type | description|
-|-- | -- | -- | 
-|classUuid | string| Class Id|
-|name | string | Name of the Joined Class|
-|subtitle | string | Subtitle of Joined Class|
+```js
+{
+  class:
+  {
+    uuid: string;
+    title: string;
+    subtitle: string;
+    memberType: MemberType.STUDENT; // student
+  };
+  status: number
+}
+```
 
 <br>
 
