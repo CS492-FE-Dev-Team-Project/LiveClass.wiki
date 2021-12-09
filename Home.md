@@ -15,6 +15,8 @@
 |Client|![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=for-the-badge&logo=chakraui&logoColor=white) 
 |Server|![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 
+
+ ---
 ## 🧑‍💻 주간 회의 & 멘토링
 
 프로젝트 진행상황을 공유하고 이슈를 배분하기 위해 매주 수요일에 주간 회의를 진행했습니다.
@@ -34,3 +36,5 @@
 |2021/11/11|[3차 멘토링](https://github.com/CS492-FE-Dev-Team-Project/FE-Dev-Client/issues/29)|
 |2021/11/18|[4차 멘토링](https://github.com/CS492-FE-Dev-Team-Project/FE-Dev-Client/issues/39)|
 |2021/11/25|[5차 멘토링](https://github.com/CS492-FE-Dev-Team-Project/FE-Dev-Client/issues/76)|
+
+---
