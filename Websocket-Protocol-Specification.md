@@ -16,145 +16,201 @@ Class에 접속할 때와, 접속한 이후로 사용되는 이벤트들입니�
 
 Classroom에 입장하는 프로토콜입니다.
 
-- Client -> Server
+### Client -> Server
 
-  - Data
-  ```js
+- Data
+```js
+{
+  classUuid: string
+}
+```
+- Server State Change
+
+classUuid에 해당하는 Class 소켓 룸으로 입장합니다.
+
+### Server -> Client
+- Data
+```js
+{
+  classUuid: string;
+  instructor: // instructor information
   {
-    classUuid: string
-  }
-  ```
-  - Server State Change
-
-  classUuid에 해당하는 Class 소켓 룸으로 입장합니다.
-
-- Server -> Client
-  - Data
-  ```js
-  {
-    classUuid: string;
-    instructor: // instructor information
-    {
-      userId: number;
-      userName: string;
-      memberType: MemberType.INSTRUCTOR;
-    },
-    status: number
-  }
-  ```
+    userId: number;
+    userName: string;
+    memberType: MemberType.INSTRUCTOR;
+  },
+  status: number
+}
+```
 
 <br/>
 
 ## GetLectures
 
-- Client -> Server
-  - Data
-  - Server State
+### Client -> Server
+- Data
+- Server State
 
-- Server -> Client
-  - Data
+### Server -> Client
+- Data
 
 ## CreateLecture
 
-- Client -> Server
-  - Data
-  - Server State
+### Client -> Server
+- Data
+- Server State
 
-- Server -> Client
-  - Data
-
-## GetClassMembers
-
-- Client -> Server
-  - Data
-  - Server State
-
-- Server -> Client
-  - Data
+### Server -> Client
+- Data
 
 ## GetClassMembers
 
-- Client -> Server
-  - Data
-  - Server State
+### Client -> Server
+- Data
+- Server State
 
-- Server -> Client
-  - Data
+### Server -> Client
+- Data
 
 # Lecture Protocols
 
 ## JoinLecture
 
-- Client -> Server
-  - Data
-  - Server State
+### Client -> Server
+- Data
+- Server State
 
-- Server -> Client
-  - Data
+### Server -> Client
+- Data
 
 ## ExitLecture
 
-- Client -> Server
-  - Data
-  - Server State
+### Client -> Server
+- Data
+- Server State
 
-- Server -> Client
-  - Data
+### Server -> Client
+- Data
 
 ## GetActiveLectureMember
 
-- Client -> Server
-  - Data
-  - Server State
+### Client -> Server
+- Data
+- Server State
 
-- Server -> Client
-  - Data
+### Server -> Client
+- Data
 
 ## SetLectureLiveStatus
 
-- Client -> Server
-  - Data
-  - Server State
+### Client -> Server
+- Data
+- Server State
 
-- Server -> Client
-  - Data
+### Server -> Client
+- Data
 
 # Youtube Protocols
 
 ## InstructorTimeChange
 
-- Client -> Server
-  - Data
-  - Server State
+### Client -> Server
+- Data
+- Server State
 
-- Server -> Client
-  - Data
+### Server -> Client
+- Data
 
 ## InstructorPlay
 
-- Client -> Server
-  - Data
-  - Server State
+### Client -> Server
+- Data
+- Server State
 
-- Server -> Client
-  - Data
+### Server -> Client
+- Data
 
 ## InstructorPause
 
-- Client -> Server
-  - Data
-  - Server State
+### Client -> Server
+- Data
+- Server State
 
-- Server -> Client
-  - Data
+### Server -> Client
+- Data
 
 ## SelectVideo
 
-- Client -> Server
-  - Data
-  - Server State
+### Client -> Server
+- Data
+- Server State
 
-- Server -> Client
-  - Data
+### Server -> Client
+- Data
 
-# 
+# Chat Protocols
+
+## LiveChatTextMessage
+### Client -> Server
+- Data
+- Server State
+
+### Server -> Client
+- Data
+
+## LiveChatAudioMessage
+### Client -> Server
+- Data
+- Server State
+
+### Server -> Client
+- Data
+
+## TimeMarkerClicked
+### Client -> Server
+- Data
+- Server State
+
+### Server -> Client
+- Data
+
+# Marker Protocols
+## CreateMarker
+### Client -> Server
+- Data
+- Server State
+
+### Server -> Client
+- Data
+
+## DeleteMarker
+### Client -> Server
+- Data
+- Server State
+
+### Server -> Client
+- Data
+
+## MarkerTextMessage
+### Client -> Server
+- Data
+- Server State
+
+### Server -> Client
+- Data
+
+## GetMarkerMessages
+### Client -> Server
+- Data
+- Server State
+
+### Server -> Client
+- Data
+
+## GetMarkers
+### Client -> Server
+- Data
+- Server State
+
+### Server -> Client
+- Data
