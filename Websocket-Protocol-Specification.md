@@ -139,35 +139,84 @@ No Change
 ### Server -> Client
 - Data
 ```js
-
+{
+  user: UserEntity; // server/src/entity/userEntity.ts
+  lecture: Lecture; // server/src/data/lecture.ts
+  status: number;
+}
 ```
 
 ## ExitLecture
 
 ### Client -> Server
 - Data
+```js
+{ 
+  classUuid:string;
+  lectureId:number;
+}
+```
 - Server State
+1. Exit lecture socket room
+2. If user it instructor and lecture was on live, stop live end broadcast live stop event
+3. Broadcast changed active lecture member to lecture socket room
+4. Broadcast lecture information to class socket room
 
 ### Server -> Client
 - Data
+```
+This Event shouldn't be emitted to client
+```
 
 ## GetActiveLectureMember
 
 ### Client -> Server
 - Data
+```js
+{
+  classUuid: string;
+  lectureId: number;
+}
+```
+
 - Server State
+```
+No Change
+```
 
 ### Server -> Client
 - Data
+```js
+{
+  members: Member[]; // array of lecture participants
+  status: number;
+}
+```
 
 ## SetLectureLiveStatus
 
 ### Client -> Server
 - Data
+```js
+{
+  classUuid: string;
+  lectureId: number;
+  status: boolean;
+}
+```
 - Server State
+1. Set lecture live status to given status
+2. Broadcast live status to user, lecture room
+3. Broadcast lecture information to class socket room
 
 ### Server -> Client
 - Data
+```
+{
+  liveStatus: boolean;
+  status: number;
+}
+```
 
 # Youtube Protocols
 
