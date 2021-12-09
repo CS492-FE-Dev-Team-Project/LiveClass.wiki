@@ -1,5 +1,3 @@
-# HTTP
-
 LiveClass에서 사용되는 REST api의 목록입니다.
 
 모든 api는 private api로, LiveClass에 가입한 유저만이 인증 후 사용할 수 있습니다.
