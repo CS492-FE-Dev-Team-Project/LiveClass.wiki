@@ -355,39 +355,104 @@ Broadcast audio message to lecture room
 ## CreateMarker
 ### Client -> Server
 - Data
+```js
+{
+  classUuid: string;
+  lectureId: number;
+  marker: // MarkerRequest
+  {
+    markerType: MarkerType;
+    videoIndex: number;
+    time: number;
+  }
+}
+```
 - Server State
+1. Save marker information in DB using given MarkerRequest data
+2. Add marker into lecture
+3. Broadcast marker info to lecture room
 
 ### Server -> Client
 - Data
-
-## DeleteMarker
-### Client -> Server
-- Data
-- Server State
-
-### Server -> Client
-- Data
+```js
+{
+  marker: Marker; // server/src/data/marker.ts
+  status: number;
+}
+```
 
 ## MarkerTextMessage
 ### Client -> Server
 - Data
+```js
+{
+  classUuid: string;
+  lectureId: number;
+  markerTextMessage: 
+  {
+    markerId: number;
+    message: string;
+  }
+}
+```
 - Server State
+1. Try to translate
+2. Save marker message into DB
+3. Create message that has `Message & { messageId: number }` type
+4. Broadcast it to lecture room
 
 ### Server -> Client
 - Data
+```
+{
+  markerId: number;
+  savedMessage: Message & { messageId: number };
+  status: number;
+}
+```
 
 ## GetMarkerMessages
 ### Client -> Server
 - Data
+```js
+{
+  markerId: number;
+}
+```
 - Server State
+```
+No Change
+```
 
 ### Server -> Client
 - Data
+```
+{
+  textMessages: (Message & { messageId: number })[];
+  status: number;
+}
+```
 
 ## GetMarkers
 ### Client -> Server
 - Data
+```js
+{
+  classUuid: string;
+  lectureId: number;
+  videoIndex: number;
+}
+```
 - Server State
+```js
+No Change
+```
 
 ### Server -> Client
 - Data
+```js
+{
+  markers: Marker[]; // markers of given video index
+  status: number;
+}
+```
