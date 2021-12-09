@@ -1,7 +1,11 @@
-# Websocket
+LiveClass는 실시간 통신을 위해 대부분의 IO를 Websocket을 이용해서 처리합니다.
 
-### Event specifications
-#### 1. JoinClass
+웹소켓 프로토콜을 위해서 room 기능과 broadcasting 기능을 제공하는 socket.io 라이브러리를 사용하였습니다.
+
+문서에는 이벤트 이름과
+
+# Class Protocol Events
+## JoinClass
 
 -**Description**  
 Given `classUuid`, join Socket room of given class
