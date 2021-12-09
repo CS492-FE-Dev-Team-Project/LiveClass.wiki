@@ -228,7 +228,7 @@ No Change
 {
   classUuid: string;
   lectureId: number;
-  newtime: ??;
+  newtime: number;
 }
 ```
 - Server State
