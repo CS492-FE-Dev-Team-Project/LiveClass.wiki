@@ -1,4 +1,3 @@
-# Root directory
 ```
 client                 // React application
 |- public
