@@ -136,3 +136,36 @@ Nothing
 
 네이버 로그인 callback url입니다. 네이버 로그인 성공 시 이 엔드포인트로 리다이렉트되며, 다시 클라이언트 페이지로 리다이렉트됩니다. 클라이언트 사이드에서 이 엔드포인트로 명시적으로 호출해선 안됩니다.
 
+<br>
+
+# Translate API
+
+번역 api입니다. 네이버 papago api를 호출해서 번역된 텍스트를 돌려줍니다.
+
+현재 LiveClass에서 지원하는 언어인 영어, 한국어로만 번역할 수 있습니다.
+
+주어진 문장의 언어를 papago language detection api로 분석한 후 영어 혹은 한국어이고 주어진 target language와 다를 경우 papago translation api를 호출해 번역합니다.
+
+## **POST** `/translate`
+
+- Request
+
+```js
+{
+  translateArray: string[];
+  target: Language;  // "ko" or "en"
+}
+```
+
+- Request
+
+```js
+{
+  translated:
+  {
+    result: string;
+    status: number;
+  }[];
+  status: number
+```
+
