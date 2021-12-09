@@ -8,7 +8,7 @@ LiveClass는 실시간 통신을 위해 대부분의 IO를 Websocket을 이용�
 - 서버 상태 변화
 - 이벤트가 Server -> Client로 emit될 때 지니는 data type
 
-# Class Protocol Events
+# Class Protocols
 
 Class에 접속할 때와, 접속한 이후로 사용되는 이벤트들입니다.
 
@@ -43,3 +43,118 @@ Classroom에 입장하는 프로토콜입니다.
   }
   ```
 
+<br/>
+
+## GetLectures
+
+- Client -> Server
+  - Data
+  - Server State
+
+- Server -> Client
+  - Data
+
+## CreateLecture
+
+- Client -> Server
+  - Data
+  - Server State
+
+- Server -> Client
+  - Data
+
+## GetClassMembers
+
+- Client -> Server
+  - Data
+  - Server State
+
+- Server -> Client
+  - Data
+
+## GetClassMembers
+
+- Client -> Server
+  - Data
+  - Server State
+
+- Server -> Client
+  - Data
+
+# Lecture Protocols
+
+## JoinLecture
+
+- Client -> Server
+  - Data
+  - Server State
+
+- Server -> Client
+  - Data
+
+## ExitLecture
+
+- Client -> Server
+  - Data
+  - Server State
+
+- Server -> Client
+  - Data
+
+## GetActiveLectureMember
+
+- Client -> Server
+  - Data
+  - Server State
+
+- Server -> Client
+  - Data
+
+## SetLectureLiveStatus
+
+- Client -> Server
+  - Data
+  - Server State
+
+- Server -> Client
+  - Data
+
+# Youtube Protocols
+
+## InstructorTimeChange
+
+- Client -> Server
+  - Data
+  - Server State
+
+- Server -> Client
+  - Data
+
+## InstructorPlay
+
+- Client -> Server
+  - Data
+  - Server State
+
+- Server -> Client
+  - Data
+
+## InstructorPause
+
+- Client -> Server
+  - Data
+  - Server State
+
+- Server -> Client
+  - Data
+
+## SelectVideo
+
+- Client -> Server
+  - Data
+  - Server State
+
+- Server -> Client
+  - Data
+
+# 
