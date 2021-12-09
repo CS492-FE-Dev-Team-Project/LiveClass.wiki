@@ -224,6 +224,13 @@ No Change
 
 ### Client -> Server
 - Data
+```js
+{
+  classUuid: string;
+  lectureId: number;
+  newtime: ??;
+}
+```
 - Server State
 
 ### Server -> Client
@@ -233,28 +240,66 @@ No Change
 
 ### Client -> Server
 - Data
+```js
+{
+  classUuid: string;
+  lectureId: number;
+}
+```
 - Server State
+```
+No Change
+```
 
 ### Server -> Client
 - Data
+```
+undefined // No data, Just event
+```
 
 ## InstructorPause
 
 ### Client -> Server
 - Data
+```js
+{
+  classUuid: string;
+  lectureId: number;
+}
+```
 - Server State
+```
+No Change
+```
 
 ### Server -> Client
 - Data
+```
+undefined // No data, Just event
+```
 
 ## SelectVideo
 
 ### Client -> Server
 - Data
+```js
+{
+  classUuid: string;
+  lectureId: number;
+  selectedVideoIdx: number;
+}
+```
 - Server State
+Set video index of lecture to given index
 
 ### Server -> Client
 - Data
+```js
+{
+  selectedVideoIdx: number;
+  status: number;
+}
+```
 
 # Chat Protocols
 
