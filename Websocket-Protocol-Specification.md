@@ -306,26 +306,50 @@ Set video index of lecture to given index
 ## LiveChatTextMessage
 ### Client -> Server
 - Data
+```js
+{
+  classUuid: string;
+  lectureId: number;
+  text: string;
+}
+```
+
 - Server State
+1. Try translating in both Korean & English
+2. Create Message (`server/src/types/index.ts:18`)
+3. Store message to lecture
+4. Broadcast message to lecture room
 
 ### Server -> Client
 - Data
+```
+{
+  message: Message;
+  status: number;
+}
+```
 
 ## LiveChatAudioMessage
 ### Client -> Server
 - Data
+```js
+{ 
+  classUuid: string;
+  lectureId: number;
+  arrayBuffer: ArrayBuffer;
+}
+```
 - Server State
+Broadcast audio message to lecture room
 
 ### Server -> Client
 - Data
-
-## TimeMarkerClicked
-### Client -> Server
-- Data
-- Server State
-
-### Server -> Client
-- Data
+```js
+{
+  senderId: number;
+  arrayBuffer: ArrayBuffer;
+}
+```
 
 # Marker Protocols
 ## CreateMarker
