@@ -1,5 +1,3 @@
-
-
 # Websocket
 
 ### Event specifications
