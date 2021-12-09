@@ -3,6 +3,54 @@ You should install [docker](https://docs.docker.com/get-docker/) and [docker-com
 
 <br>
 
+## `.env` settings
+
+For security reasons, we use `dotenv` file to configure environmental variables.
+
+To host the server in your own local machine or any other environments, you need to set `.env` file for both server/client.
+
+Especially, LiveClass uses naver login api, papago language detection/translation api, google youtube apis at runtime. 
+
+So to host the service as normal, you should provide the api keys in the `.env` files.
+
+We created `.env.example` files at both `client` and `server` directories for your ease of configuration. 
+
+You can modify the file as you want.
+
+### Server
+
+```
+# DB_config
+DB_HOST=fedev-mysql-server
+DB_PORT=3306
+DB_USERNAME=user
+DB_ROOT_PASSWORD=root1234
+DB_PASSWORD=password1234
+MAINDB_NAME=maindb
+TESTDB_NAME=testdb
+
+# Server_config
+SERVER_PORT=5000
+
+# Secret Key for session
+SESSION_SECRET=m!y@s#e$c%r%e^t
+
+# Naver
+# OAuth Secrets
+NAVER_AUTH_CLIENT_ID='client id'
+NAVER_AUTH_CLIENT_SECRET='client secret'
+NAVER_AUTH_CALLBACK_URL='callback url'
+``` 
+
+### Client
+
+```
+# API Key for Youtube
+REACT_APP_YOUTUBE_API_KEY='youtube google api key'
+```
+
+<br/>
+
 ## Run Development Server
 
 This repository contains both client and server implementation, each in separate folder.
